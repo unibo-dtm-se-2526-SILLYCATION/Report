@@ -18,10 +18,6 @@ nav_order: 1
 
 Here you should briefly explain what the project is about.
 
-## Disclaimer (if needed)
+## Use of generative AI
 
-During the preparation of this work, the author(s) used [NAME TOOL / SERVICE] to [REASON].
-
-After using this tool/service, the author(s) reviewed and edited the content as needed
-and take(s) full responsibility for the content of the final report/artifact.
-
+OpenAI Codex drafted the Concept and Requirements sections in English from the project specification and checked the requirement references. The team still needs to review these drafts and complete the disclosure for any other use of AI in the report or software before submission.
