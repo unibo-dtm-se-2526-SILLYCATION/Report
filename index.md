@@ -20,4 +20,4 @@ Here you should briefly explain what the project is about.
 
 ## Use of generative AI
 
-OpenAI Codex drafted the Concept and Requirements sections in English from the project specification and checked the requirement references. The team still needs to review these drafts and complete the disclosure for any other use of AI in the report or software before submission.
+OpenAI Codex drafted the Concept and Requirements sections in English from the project specification and checked the requirement references. Codex also drafted the Design section by comparing the domain specification, state diagrams and integrated backend code. The team still needs to review these drafts and complete the disclosure for any other use of AI in the report or software before submission.
